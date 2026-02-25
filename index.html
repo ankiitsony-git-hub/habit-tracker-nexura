@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>daily habit tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="navbar">
+        <b>Your Daily Habbit </b>
+    </div>
+
+
+    <div class="maindiv">
+
+<div class="sidebar">
+        <div class="logo">  Progress <br> Dashboard</div>
+
+    <div class="pdBox">
+      <h2 id="totalHabits">0</h2>
+      <p>Total Habits</p>
+    </div>
+
+    <div class="pdBox">
+      <h2 id="completedToday">0</h2>
+      <p>Completed Today</p>
+    </div>
+
+    <div class="pdBox">
+      <h2 id="successRate">0%</h2>
+      <p>Success Rate</p>
+    </div>
+    </div>
+
+
+
+
+<main class="main">
+
+    <div class="topbar">
+      <h1>Daily Habits</h1>
+    </div>
+
+    
+    <div class="addHabit">
+      <input id="habitInput" placeholder="Add habit : Exercise, Reading, Coding, Drinking water" />
+      <button class="btnAdd" onclick="addHabit()">Add</button>
+    </div>
+
+   
+    
+    <div class="tableWrap">
+      <div class="tableHeader">
+        <div>Habit</div>
+        <div>Streak</div>
+        <div>Status</div>
+        <div>Actions</div>
+      </div>
+<div id="habitTable"></div>
+
+
+      
+    </div>
+
+  </main>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
